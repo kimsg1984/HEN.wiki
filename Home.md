@@ -1,5 +1,3 @@
-# HEN(암탉) 개발기  
-
 ## HEN(암탉)이란?  
 ![HEN_IMG]
 HEN은 Handy Editor for New Generation의 약자로, PyQT4 기반의 Wiki-Wiki 데스크탑 메모장으로 그놈 제단의 오픈소스 소프트웨어인 [TOMBOY]를 모티브로 하고 있습니다.  
