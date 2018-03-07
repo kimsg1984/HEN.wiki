@@ -1,5 +1,6 @@
 # HEN(암탉)이란?  
 ![HEN_IMG]
+![HEN_IMG2]
 HEN은 Handy Editor for New Generation의 약자로, PyQT4 기반의 Wiki-Wiki 데스크탑 메모장으로 그놈 제단의 오픈소스 소프트웨어인 [TOMBOY]를 모티브로 하고 있습니다.  
 
 # 왜 Wiki-Wiki이지?
@@ -49,3 +50,4 @@ HEN의 기본적인 개발이 이루어진 후에는, 본 개발자가 활용하
 [톰보이사진]: https://git.gnome.org/browse/tomboy/plain/data/icons/hicolor_apps_256x256_tomboy.png
 [톰보이사진2]: https://github.com/kimsg1984/HEN/blob/between_syntax_highliter_and_native_link/tomboy.png
 [HEN_IMG]: https://upload.wikimedia.org/wikipedia/commons/0/0c/Hen_with_chicks%2C_Raisen_district%2C_MP%2C_India.jpg
+[HEN_IMG2]: https://github.com/kimsg1984/HEN/blob/between_syntax_highliter_and_native_link/hen.png
