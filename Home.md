@@ -50,4 +50,4 @@ HEN의 기본적인 개발이 이루어진 후에는, 본 개발자가 활용하
 [톰보이사진]: https://git.gnome.org/browse/tomboy/plain/data/icons/hicolor_apps_256x256_tomboy.png
 [톰보이사진2]: https://github.com/kimsg1984/HEN/blob/between_syntax_highliter_and_native_link/src/img/tomboy.png
 [HEN_IMG]: https://upload.wikimedia.org/wikipedia/commons/0/0c/Hen_with_chicks%2C_Raisen_district%2C_MP%2C_India.jpg
-[HEN_IMG2]: https://github.com/kimsg1984/HEN/blob/between_syntax_highliter_and_native_link/src/img/hen.png
+[HEN_IMG2]: https://github.com/kimsg1984/HEN/blob/between_syntax_highliter_and_native_link/src/img/hen_img.png
