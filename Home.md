@@ -8,6 +8,7 @@ Wiki-Wiki형식은 정보를 저장하고 가공하고 불러오는데 있어 �
 # 그럼 기존에 있는거 쓰지 왜 혼자 이런걸 만들고 있는거지?
 본 개발자는 2012년에 에버노트에서 톰보이로 갈아탄 이후 줄곳 톰보이만을 사용하고 있습니다. 다른 위키 어플리케이션들과는 달리 톰보이는 별도의 '신텍'적용이 필요 없이, 이미 생성된 키워드 리스트를 기반으로 실시간으로 작성하는 문서에 링크를 걸어줍니다(기존에 '사과'라는 제목으로 글이 작성되어있다면, 타이핑 하는 도중에 '사과'라고 글을 치면 실시간으로 링크가 부여됩니다). 6년 넘게 사용해왔으며 더이상 다른 메모 어플리케이션으로 갈아탈 생각 없이 써오고 있습니다(작성된 문서만 1916개 입니다). 하지만 [TOMBOY]는 다음과 같은 문제들로 인해 업무 능력치의 포화상태에 이르러있습니다.  
 ![톰보이사진]
+![톰보이사진2]
 
 ## [TOMBOY]의 한계
 1. **TOMBOY는 리크 문서들을 '한 바구니'에 담습니다.** 새로운 링크 문서를 생성시, 링크 키워드를 매번 다른 문서들 사이에서 검색을 하는데, 바구니에 담긴 링크 문서들의 개수가 늘어날수록 검색 속도가 더뎌집니다. 바구니가 비대해지지 않도록 주제에 따라서 문서들을 각각의 바구니에 나누어 담을 수 있으면 훨씬 효율적이겠지만, 톰보이는 해당 기능을 제공하지 않습니다.  
@@ -46,4 +47,5 @@ HEN의 기본적인 개발이 이루어진 후에는, 본 개발자가 활용하
 [TOMBOY]: https://wiki.gnome.org/Apps/Tomboy
 [CHEF]: https://ko.wikipedia.org/wiki/%EC%85%B0%ED%94%84_(%EC%86%8C%ED%94%84%ED%8A%B8%EC%9B%A8%EC%96%B4)
 [톰보이사진]: https://git.gnome.org/browse/tomboy/plain/data/icons/hicolor_apps_256x256_tomboy.png
+[톰보이사진2]: https://github.com/kimsg1984/HEN/blob/between_syntax_highliter_and_native_link/tomboy.png
 [HEN_IMG]: https://upload.wikimedia.org/wikipedia/commons/0/0c/Hen_with_chicks%2C_Raisen_district%2C_MP%2C_India.jpg
