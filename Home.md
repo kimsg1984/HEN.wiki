@@ -53,4 +53,4 @@ HEN의 기본적인 개발이 이루어진 후에는, 본 개발자가 활용하
 [톰보이사진2]: https://github.com/kimsg1984/HEN/blob/between_syntax_highliter_and_native_link/src/img/tomboy.png
 [HEN_IMG]: https://upload.wikimedia.org/wikipedia/commons/0/0c/Hen_with_chicks%2C_Raisen_district%2C_MP%2C_India.jpg
 [HEN_IMG2]: https://github.com/kimsg1984/HEN/blob/between_syntax_highliter_and_native_link/src/img/hen_img.png
-[핵심 클래스 설명]: https://github.com/kimsg1984/HEN/wiki/https://github.com/kimsg1984/HEN/wiki/%ED%95%B5%EC%8B%AC-%ED%81%B4%EB%9E%98%EC%8A%A4-%EC%84%A4%EB%AA%85
+[핵심 클래스 설명]: https://github.com/kimsg1984/HEN/wiki/%ED%95%B5%EC%8B%AC-%ED%81%B4%EB%9E%98%EC%8A%A4-%EC%84%A4%EB%AA%85
